@@ -3,14 +3,14 @@
 ```mermaid
 flowchart LR
   USER[User] --> BROWSER[Browser]
-  BROWSER --> VITE[Vite-served React app]
-  VITE --> APP[src/App.tsx]
-  APP --> SEARCH[In-memory search and topic filter]
-  APP --> DETAIL[Selected-record detail modal]
-  DATA[src/data.ts\n6 illustrative records] --> SEARCH
+  BROWSER --> VITE["Vite-served React app"]
+  VITE --> APP["src/App.tsx"]
+  APP --> SEARCH["In-memory search and topic filter"]
+  APP --> DETAIL["Selected-record detail modal"]
+  DATA["src/data.ts<br/>6 illustrative records"] --> SEARCH
   DATA --> DETAIL
-  SEARCH --> RESULTS[Rendered sample cards or empty-result message]
-  API[No backend or external data API in current repository]
+  SEARCH --> RESULTS["Rendered sample cards or empty-result message"]
+  API["No backend or external data API in current repository"]
 ```
 
 ## Boundaries
