@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import { datasets, type Dataset } from './data';
+import { filterDatasets } from './catalogue';
 
 const topics = ['All topics', 'Housing', 'Climate', 'Transport', 'Economy'];
 
@@ -7,11 +8,7 @@ export default function App() {
   const [query, setQuery] = useState('');
   const [topic, setTopic] = useState('All topics');
   const [selected, setSelected] = useState<Dataset | null>(null);
-  const visibleDatasets = useMemo(() => datasets.filter((dataset) => {
-    const matchesTopic = topic === 'All topics' || dataset.topic === topic;
-    const searchable = `${dataset.title} ${dataset.description} ${dataset.publisher} ${dataset.topic}`.toLowerCase();
-    return matchesTopic && searchable.includes(query.toLowerCase());
-  }), [query, topic]);
+  const visibleDatasets = useMemo(() => filterDatasets(datasets, query, topic), [query, topic]);
 
   return (
     <main className="app-shell">
