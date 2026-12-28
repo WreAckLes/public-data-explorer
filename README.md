@@ -23,7 +23,15 @@ Public data can be difficult to discover and compare. A useful catalogue should 
 - Open a detail view for each dataset.
 - Responsive layout with a sample dataset catalogue.
 
-**Data integrity notice:** all six records in `src/data.ts` are illustrative examples. They are not fetched from live public-data portals. Publisher names, update labels, and file sizes are sample interface content. The “Submit a dataset”, sort control, and “Explore source” action are not connected to live services.
+**Data integrity notice:** all six records in src/data.ts are illustrative examples. They are not fetched from live public-data portals. Publisher names, update labels, and file sizes are sample interface content. The “Submit a dataset”, sort control, and “Explore source” action are not connected to live services.
+
+## Project structure
+
+- src/App.tsx — catalogue interface, search, topic filtering, and detail view.
+- src/data.ts — six illustrative dataset records.
+- src/styles.css — visual styling and responsive layout.
+- package.json and tsconfig.json — frontend scripts and TypeScript configuration.
+- .github/workflows/ci.yml — production-build check.
 
 ## Delivery roadmap
 
@@ -40,17 +48,25 @@ Public data can be difficult to discover and compare. A useful catalogue should 
 ```sh
 npm install
 npm run dev
-``
+```
 
 Create a production build:
 ```sh
 npm run build
 npm run preview
-``
+```
 
 ## Quality checks
 
 GitHub Actions runs the TypeScript/Vite production build on pushes and pull requests.
+
+## Contributing
+
+Open an issue describing the discovery or data-quality problem before proposing a substantial change. Dataset integrations must include a traceable publisher/source URL, licence information where available, update/freshness handling, and clear failure states. Keep illustrative records visibly labelled until they are replaced with verified source data.
+
+## Licence
+
+No licence file is currently present. All rights remain with the respective rights holders; do not assume permission to reuse or redistribute this project until a licence is added.
 
 ## Project status
 
