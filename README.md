@@ -1,7 +1,7 @@
 ![PUBLIC DATA EXPLORER](https://capsule-render.vercel.app/api?type=waving&height=190&color=0%3A052e2b%2C100%3A059669&text=PUBLIC%20DATA%20EXPLORER&fontColor=ffffff&fontSize=34&fontAlignY=36&desc=Making%20public%20information%20easier%20to%20discover&descAlignY=58&descSize=15)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Project-Portfolio%2520Project-blueviolet?style=for-the-badge" alt="Project" />
+  <img src="https://img.shields.io/badge/Project-Portfolio-Project-blueviolet?style=for-the-badge" alt="Project" />
   <img src="https://img.shields.io/github/last-commit/WreAckLes/public-data-explorer?style=for-the-badge&color=0ea5e9" alt="Last commit" />
   <img src="https://img.shields.io/github/actions/workflow/status/WreAckLes/public-data-explorer/ci.yml?branch=main&style=for-the-badge&label=CI" alt="CI status" />
 </p>
